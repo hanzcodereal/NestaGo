@@ -1,5 +1,4 @@
 -dontwarn com.google.android.gms.**
--dontwarn com.google.firebase.**
 -ignorewarnings
 
 -keep class com.margelo.nitro.** { *; }
