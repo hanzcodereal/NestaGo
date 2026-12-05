@@ -4169,9 +4169,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"aniflix@workspace:.":
+"nestago@workspace:.":
   version: 0.0.0-use.local
-  resolution: "aniflix@workspace:."
+  resolution: "nestago@workspace:."
   dependencies:
     "@babel/core": ^7.26.10
     "@babel/preset-env": ^7.26.9
@@ -6898,9 +6898,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"expo@patch:expo@npm%3A57.0.11#./.yarn/patches/expo-npm-56.0.4-9a53e4b90a.patch::locator=aniflix%40workspace%3A.":
+"expo@patch:expo@npm%3A57.0.11#./.yarn/patches/expo-npm-56.0.4-9a53e4b90a.patch::locator=nestago%40workspace%3A.":
   version: 57.0.11
-  resolution: "expo@patch:expo@npm%3A57.0.11#./.yarn/patches/expo-npm-56.0.4-9a53e4b90a.patch::version=57.0.11&hash=40c353&locator=aniflix%40workspace%3A."
+  resolution: "expo@patch:expo@npm%3A57.0.11#./.yarn/patches/expo-npm-56.0.4-9a53e4b90a.patch::version=57.0.11&hash=40c353&locator=nestago%40workspace%3A."
   dependencies:
     "@babel/runtime": ^7.20.0
     "@expo/cli": ^57.0.13
@@ -9422,9 +9422,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"metro-runtime@patch:metro-runtime@npm%3A0.84.4#./.yarn/patches/metro-runtime-npm-0.84.4-9533293c73.patch::locator=aniflix%40workspace%3A.":
+"metro-runtime@patch:metro-runtime@npm%3A0.84.4#./.yarn/patches/metro-runtime-npm-0.84.4-9533293c73.patch::locator=nestago%40workspace%3A.":
   version: 0.84.4
-  resolution: "metro-runtime@patch:metro-runtime@npm%3A0.84.4#./.yarn/patches/metro-runtime-npm-0.84.4-9533293c73.patch::version=0.84.4&hash=8f19b7&locator=aniflix%40workspace%3A."
+  resolution: "metro-runtime@patch:metro-runtime@npm%3A0.84.4#./.yarn/patches/metro-runtime-npm-0.84.4-9533293c73.patch::version=0.84.4&hash=8f19b7&locator=nestago%40workspace%3A."
   dependencies:
     "@babel/runtime": ^7.25.0
     flow-enums-runtime: ^0.0.6
@@ -9549,9 +9549,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"metro@patch:metro@npm%3A0.84.4#./.yarn/patches/metro-npm-0.84.4-68d21d57b4.patch::locator=aniflix%40workspace%3A.":
+"metro@patch:metro@npm%3A0.84.4#./.yarn/patches/metro-npm-0.84.4-68d21d57b4.patch::locator=nestago%40workspace%3A.":
   version: 0.84.4
-  resolution: "metro@patch:metro@npm%3A0.84.4#./.yarn/patches/metro-npm-0.84.4-68d21d57b4.patch::version=0.84.4&hash=1dd631&locator=aniflix%40workspace%3A."
+  resolution: "metro@patch:metro@npm%3A0.84.4#./.yarn/patches/metro-npm-0.84.4-68d21d57b4.patch::version=0.84.4&hash=1dd631&locator=nestago%40workspace%3A."
   dependencies:
     "@babel/code-frame": ^7.29.0
     "@babel/core": ^7.25.2
@@ -10807,9 +10807,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-native-marked@patch:react-native-marked@npm%3A8.1.1#./.yarn/patches/react-native-marked-npm-8.1.0-775c67adf8.patch::locator=aniflix%40workspace%3A.":
+"react-native-marked@patch:react-native-marked@npm%3A8.1.1#./.yarn/patches/react-native-marked-npm-8.1.0-775c67adf8.patch::locator=nestago%40workspace%3A.":
   version: 8.1.1
-  resolution: "react-native-marked@patch:react-native-marked@npm%3A8.1.1#./.yarn/patches/react-native-marked-npm-8.1.0-775c67adf8.patch::version=8.1.1&hash=992d4f&locator=aniflix%40workspace%3A."
+  resolution: "react-native-marked@patch:react-native-marked@npm%3A8.1.1#./.yarn/patches/react-native-marked-npm-8.1.0-775c67adf8.patch::version=8.1.1&hash=992d4f&locator=nestago%40workspace%3A."
   dependencies:
     "@jsamr/counter-style": 2.0.2
     "@jsamr/react-native-li": 2.3.1
@@ -11055,9 +11055,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-native-webview@patch:react-native-webview@npm%3A14.0.1#./.yarn/patches/react-native-webview-npm-14.0.1-5188b52144.patch::locator=aniflix%40workspace%3A.":
+"react-native-webview@patch:react-native-webview@npm%3A14.0.1#./.yarn/patches/react-native-webview-npm-14.0.1-5188b52144.patch::locator=nestago%40workspace%3A.":
   version: 14.0.1
-  resolution: "react-native-webview@patch:react-native-webview@npm%3A14.0.1#./.yarn/patches/react-native-webview-npm-14.0.1-5188b52144.patch::version=14.0.1&hash=273507&locator=aniflix%40workspace%3A."
+  resolution: "react-native-webview@patch:react-native-webview@npm%3A14.0.1#./.yarn/patches/react-native-webview-npm-14.0.1-5188b52144.patch::version=14.0.1&hash=273507&locator=nestago%40workspace%3A."
   dependencies:
     escape-string-regexp: ^4.0.0
     invariant: 2.2.4
@@ -11105,9 +11105,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-native@patch:react-native-tvos@npm%3A0.86.2-0#./.yarn/patches/react-native-tvos-npm-0.86.2-0-3f927d5fb9.patch::locator=aniflix%40workspace%3A.":
+"react-native@patch:react-native-tvos@npm%3A0.86.2-0#./.yarn/patches/react-native-tvos-npm-0.86.2-0-3f927d5fb9.patch::locator=nestago%40workspace%3A.":
   version: 0.86.2-0
-  resolution: "react-native@patch:react-native-tvos@npm%3A0.86.2-0#./.yarn/patches/react-native-tvos-npm-0.86.2-0-3f927d5fb9.patch::version=0.86.2-0&hash=48860a&locator=aniflix%40workspace%3A."
+  resolution: "react-native@patch:react-native-tvos@npm%3A0.86.2-0#./.yarn/patches/react-native-tvos-npm-0.86.2-0-3f927d5fb9.patch::version=0.86.2-0&hash=48860a&locator=nestago%40workspace%3A."
   dependencies:
     "@react-native-tvos/virtualized-lists": 0.86.2-0
     "@react-native/assets-registry": 0.86.2
