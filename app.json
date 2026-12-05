@@ -1,0 +1,75 @@
+{
+  "name": "NestaGo",
+  "displayName": "NestaGo",
+  "userInterfaceStyle": "dark",
+  "android": {
+    "runtimeVersion": "1.0.0",
+    "intentFilters": [
+      {
+        "action": "VIEW",
+        "category": [
+          "DEFAULT"
+        ],
+        "data": [
+          {
+            "scheme": "file"
+          },
+          {
+            "scheme": "content"
+          },
+          {
+            "mimeType": "application/x-cbz"
+          },
+          {
+            "mimeType": "application/vnd.comicbook+zip"
+          }
+        ]
+      },
+      {
+        "action": "VIEW",
+        "category": [
+          "DEFAULT"
+        ],
+        "data": [
+          {
+            "host": "*"
+          },
+          {
+            "scheme": "file"
+          },
+          {
+            "scheme": "content"
+          },
+          {
+            "pathPattern": ".*\\\\.cbz"
+          },
+          {
+            "pathPattern": ".*\\\\.cbz"
+          },
+          {
+            "pathPattern": ".*\\\\..*\\\\.cbz"
+          },
+          {
+            "pathPattern": ".*\\\\..*\\\\.cbz"
+          }
+        ]
+      }
+    ]
+  },
+  "experiments": {
+    "reactCompiler": true
+  },
+  "plugins": [
+    [
+      "react-native-bottom-tabs"
+    ],
+    [
+      "expo-video",
+      {
+        "supportsBackgroundPlayback": true,
+        "supportsPictureInPicture": true
+      }
+    ],
+    "expo-sqlite"
+  ]
+}
